@@ -11,15 +11,14 @@
 ## 🛠 Technical Arsenal
 
 ### 🤖 Large Language Models & Generative AI
-<!-- > *Specializing in building next-generation AI applications with foundation models* -->
 
 | Category | Tools & Technologies |
 | :--- |:--- |
-| **LLM Frameworks** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6?style=flat-square) ![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-orange?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) |
-| **Fine-Tuning** | LoRA, QLoRA, PEFT (Parameter-Efficient Fine-Tuning), Full Fine-Tuning |
-| **RAG & Embeddings** | ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) Weaviate, Sentence Transformers |
+| **LLM Frameworks & APIs** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-orange?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlebard&logoColor=white) Ollama, llama.cpp |
+| **RAG & Vector DBs** | ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) Milvus, pgvector, Sentence Transformers |
 | **Generative AI** | Stable Diffusion, DALL-E, Midjourney API, Text-to-Image/Video Models |
 | **AI Agents** | Function Calling, Tool Use, Multi-Agent Systems, ReAct, AutoGPT Patterns |
+| **Fine-Tuning** | LoRA, QLoRA, PEFT (Parameter-Efficient Fine-Tuning), Full Fine-Tuning |
 
 ### 🧠 Deep Learning & Intelligence
 
@@ -31,18 +30,39 @@
 | **Techniques** | Transfer Learning, Data Augmentation, Model Optimization, Hyperparameter Tuning, Quantization |
 | **Foundations** | Calculus (Gradient Descent), Linear Algebra, Probability & Statistics |
 
-### 🏗 Data Engineering & Big Data
-
-*  **Languages:** ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) 
-*  **Processing:** ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=flat-square&logo=apachespark&logoColor=black) 
-*  **Databases:** SQL, NoSQL, Vector Databases (Data Cleaning & Feature Engineering) 
-
 ### 🚀 MLOps & Production Deployment
 
-*  **Lifecycle:** ![MLFlow](https://img.shields.io/badge/MLFlow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Weights & Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat-square&logo=WeightsAndBiases&logoColor=black) ![TFX](https://img.shields.io/badge/TFX-orange?style=flat-square&logo=tensorflow) 
-*  **Containerization:** ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white)
-*  **API/Serving:** ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square)
-*  **Cloud & Compute:** ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) GPU Optimization (CUDA, Mixed Precision)
+*  **Lifecycle & Optimization:** ![MLFlow](https://img.shields.io/badge/MLFlow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Weights & Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat-square&logo=WeightsAndBiases&logoColor=black) ![TFX](https://img.shields.io/badge/TFX-orange?style=flat-square&logo=tensorflow) ONNX, GPU Optimization (CUDA, Mixed Precision)
+*  **API/Serving:** ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square) Pydantic
+*  **Containerization & Web Servers:** ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) Nginx
+*  **Cloud & Compute:** ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white)
+
+### 💻 Data, Full-Stack & Mobile
+
+*  **Languages:** ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white)
+*  **Web & Mobile Frontends:** ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white) HTML, CSS, JavaScript, React, TailwindCSS
+*  **Backends & BaaS:** Node.js, Express.js, ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=Firebase&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+*  **Databases & Caching:** SQL, PostgreSQL, MongoDB, Redis
+*  **Data Handling:** ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)
+
+<!-- 
+## 🏆 Top Projects
+
+TODO: Add your top projects here! Here is a template you can use:
+
+### [Project Name 1](Link to Repo or Live Demo)
+* **What it is:** A brief 1-2 sentence description of what the project does.
+* **Tech Stack:** PyTorch, FastAPI, React
+* **Key Features:** What makes it special or the core problem it solves.
+
+### [Project Name 2](Link to Repo or Live Demo)
+* **What it is:** A brief 1-2 sentence description of what the project does.
+* **Tech Stack:** LangChain, Pinecone, Flutter, Firebase
+* **Key Features:** What makes it special or the core problem it solves.
+
+
+*(To complete this section, list your best projects above following the template, highlighting both your AI expertise and your full-stack/mobile work!)*
+-->
 
 ---
 
